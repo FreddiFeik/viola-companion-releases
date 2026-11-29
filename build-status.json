@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "9f9e5f7765d51e1b4e6116f7187dbb91c0fb5155",
   "message": "security: use independent device-generated FCM staging credential instead of Viola login token",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T22:02:49.480178Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-29T22:04:00.920114Z"
 }
