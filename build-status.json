@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "aefe453a20513457017a3decb721120086f74119",
   "message": "test: import explicit CompanionAuthorizationRevoked type",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T21:22:34.098319Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-29T21:23:42.330599Z"
 }
