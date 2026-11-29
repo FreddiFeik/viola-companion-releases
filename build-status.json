@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "c0522d793cbf11c60bae3e2db673090bc8897b3c",
-  "message": "chore: allocate isolated FCM APK test version 0.6.1-beta.6+27",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-29T20:53:12.948622Z"
+  "sha": "685dde419ac4018c83c1b6880a3df79a3d3f0ab9",
+  "message": "ci: request one private Firebase Android APK build",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T20:53:19.128850Z"
 }
