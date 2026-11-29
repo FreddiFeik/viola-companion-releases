@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "5dfb0d02c4c1b8ca5ea4a1699fbeb05d8072ac03",
   "message": "fix: restore valid Dart tests after regex replacement corrupted test source",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T22:17:32.619839Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-29T22:18:55.298305Z"
 }
