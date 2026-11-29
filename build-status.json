@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "a90da6c5afc1633cd362a51a102124ed0225e57b",
-  "message": "ci: request private beta.10 design review APK",
-  "status": "completed",
-  "conclusion": "failure",
-  "updated_at": "2026-11-29T23:44:32.228992Z"
+  "sha": "c88866ee61efef19ce68e267090d6f2114621025",
+  "message": "test: target laboratory list instead of nested text editor scrollable",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T23:48:13.687713Z"
 }
