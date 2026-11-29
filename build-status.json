@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "aefe453a20513457017a3decb721120086f74119",
-  "message": "test: import explicit CompanionAuthorizationRevoked type",
+  "sha": "04dc9f0d74f14bebc95460757293201ffb2b43e3",
+  "message": "ci: request private Android beta.7 with offline owner and isolated FCM",
   "status": "completed",
   "conclusion": "failure",
-  "updated_at": "2026-11-29T21:23:42.330599Z"
+  "updated_at": "2026-11-29T21:24:44.045234Z"
 }
