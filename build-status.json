@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "c88866ee61efef19ce68e267090d6f2114621025",
   "message": "test: target laboratory list instead of nested text editor scrollable",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T23:48:13.687713Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-29T23:49:32.587979Z"
 }
