@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "8ad32798b18d37dba0661a45c63a32d9f4170ebf",
   "message": "chore: reserve private beta.10 for original-style interface redesign",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T23:41:51.026576Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-29T23:43:02.115652Z"
 }
