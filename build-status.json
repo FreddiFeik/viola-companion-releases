@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "6d4a06e0e531db5abc4d7f9e09e3387800982b88",
   "message": "fix: preserve cached local identity on transient connectivity failures only",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T21:21:05.531798Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-29T21:22:26.668013Z"
 }
