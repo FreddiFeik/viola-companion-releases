@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "7e96baef04907a7862d3ea2a0a5d6efd5ec79b09",
-  "message": "ui: extract reusable original Companion relic surfaces and command hierarchy",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-29T23:40:16.350294Z"
+  "sha": "23c9c9b4e43de70de917e847cdf0a5af55e3f864",
+  "message": "ui: rebuild development and Firebase controls around shared relic design",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T23:40:23.404448Z"
 }
