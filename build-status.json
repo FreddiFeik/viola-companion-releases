@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "5dfb0d02c4c1b8ca5ea4a1699fbeb05d8072ac03",
-  "message": "fix: restore valid Dart tests after regex replacement corrupted test source",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-29T22:18:55.298305Z"
+  "sha": "ad97b2866fbc06f1810494f41c38d4748a869860",
+  "message": "ci: retry private beta.8 after Dart test repair",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T22:19:02.541713Z"
 }
