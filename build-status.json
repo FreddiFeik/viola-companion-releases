@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "51ffa98abae922ff58b37d22d364ed285c7bb3bb",
   "message": "ci: request private beta.8 APK for standalone FCM smoke server",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T22:04:08.314068Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-29T22:05:06.909993Z"
 }
