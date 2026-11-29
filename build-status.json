@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "23c9c9b4e43de70de917e847cdf0a5af55e3f864",
-  "message": "ui: rebuild development and Firebase controls around shared relic design",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-29T23:41:42.763029Z"
+  "sha": "8ad32798b18d37dba0661a45c63a32d9f4170ebf",
+  "message": "chore: reserve private beta.10 for original-style interface redesign",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T23:41:51.026576Z"
 }
