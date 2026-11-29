@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "04dc9f0d74f14bebc95460757293201ffb2b43e3",
-  "message": "ci: request private Android beta.7 with offline owner and isolated FCM",
-  "status": "completed",
-  "conclusion": "failure",
-  "updated_at": "2026-11-29T21:24:44.045234Z"
+  "sha": "0cd0ac2a35cbec4f1ff4ba0237a3f77d108ebb48",
+  "message": "ci: retry private beta.7 APK after Flutter lint corrections",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T21:24:50.937928Z"
 }
