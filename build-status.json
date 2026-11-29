@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "ad97b2866fbc06f1810494f41c38d4748a869860",
-  "message": "ci: retry private beta.8 after Dart test repair",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-29T22:20:17.065934Z"
+  "sha": "bc26d76451ecc7e3c38b07c50c494767cb4cda7b",
+  "message": "feat: add high importance channel for visible foreground FCM notifications",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-29T23:04:18.839277Z"
 }
