@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "ce87e4d055f15048e35ab6a79fd793673978e271",
   "message": "fix: restore opted-in background status monitoring on normal app startup",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-29T23:59:34.755709Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T00:01:03.707121Z"
 }
