@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "0974a4195d6610953f5bdc5afc8c7f8fc5df9efb",
   "message": "ci: publish authenticated start and completion notifications to isolated Firebase endpoint",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T00:07:41.066462Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T00:09:02.964843Z"
 }
