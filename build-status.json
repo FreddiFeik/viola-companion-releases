@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "e25bd34db2a744b68c8b99a19a339480d8c357fd",
-  "message": "feat: display experimental ordered action list and actor diagnostics in laboratory",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T07:39:55.003150Z"
+  "sha": "c35bbc34b684c4517b2713425120241df7f40429",
+  "message": "ui: explain ambiguous trade list rejections in language diagnostics",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T07:54:15.570984Z"
 }
