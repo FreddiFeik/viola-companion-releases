@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "6d5325fbae5e2b76d31121eb0c9c526fc8718f7d",
-  "message": "polish: unify service screens, readable identity panels and localized role labels",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T09:32:25.328891Z"
+  "sha": "787e91aa8e40f33c6f5eae8baf074f4e9c1c699e",
+  "message": "polish: add restrained accessible Viola motion and prepare private beta.11",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T14:52:41.935718Z"
 }
