@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "0a39960ecfdba97e9c87cfa9d1d3929dfedd2660",
   "message": "polish: adaptive home workshop and character controls with accessible content-sized panels",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T08:37:53.529275Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T08:38:49.326509Z"
 }
