@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "09555be9472ba7ffdc74261972d62d8f0112b813",
-  "message": "assets: add owner-approved Viola launcher artwork and traced brand marks",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T01:05:17.217169Z"
+  "sha": "2f2886275290a0ec92c29633d9b1fb669c5d1f29",
+  "message": "feat: apply Viola emblem and Android launcher/notification branding with offline resource tests",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T01:05:25.294654Z"
 }
