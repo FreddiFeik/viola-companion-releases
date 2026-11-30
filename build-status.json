@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "f2d4dd5d0d6b552e460108230112bc602b78e0d5",
-  "message": "test: scroll to lazy laboratory controls after adding staging selector",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T07:19:48.743096Z"
+  "sha": "87a290ce902e975fb59ad36faef1796629d10bd1",
+  "message": "feat: display actual language rule decisions and source snippets in laboratory",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T07:32:49.161957Z"
 }
