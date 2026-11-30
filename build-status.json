@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "66b369404511169af6d0c5c65b92d0f5215a67e5",
   "message": "fix: preflight push registration and serialize foreground recovery",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T20:49:09.539285Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T20:50:19.197700Z"
 }
