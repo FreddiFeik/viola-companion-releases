@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version_name": "0.6.1-beta.5",
-  "version_code": 26,
-  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/beta-v0.6.1-beta.5/viola-companion-0.6.1-beta.5.apk",
-  "sha256": "c5f9de1e8e9fae2180b4a038ff5f897bd64de1f75d3444e2f28d478d2ff85ad7",
-  "changelog": "Beta: управление пользователями и отдельный канал обновлений.",
+  "version_name": "0.6.1-beta.11",
+  "version_code": 32,
+  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/beta-v0.6.1-beta.11/viola-companion-0.6.1-beta.11.apk",
+  "sha256": "735f3315a0ae6c482712016305a57aedff8f01e8fe86c4517c3130f52eeb6464",
+  "changelog": "Предрелизная Beta: единый интерфейс, анимации, языковая лаборатория, уведомления Firebase и адаптация экранов.",
   "published": true
 }
