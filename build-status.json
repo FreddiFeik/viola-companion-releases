@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "896051a909eee564c05c0211617799b4dc66743d",
   "message": "fix: allow local CI status fallback after failed readiness probe",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T20:55:59.825339Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T20:57:45.620169Z"
 }
