@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "6851ae4d937fc3ae97833d8123a744ac9fe4210d",
   "message": "fix: disambiguate optional ordered expectation lookup for Dart parser",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T08:00:03.951697Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T08:01:48.111268Z"
 }
