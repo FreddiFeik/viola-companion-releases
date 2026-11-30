@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "2f99c87dc9a5f054e08abfa62a683fda5d611e66",
   "message": "fix: enable verified Railway route for DNS failures and reuse successful fallback",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T18:25:00.337136Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T18:27:07.503772Z"
 }
