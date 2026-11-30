@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "87b7cb2bfccc144b9b943d25c6da274f278844e3",
   "message": "feat: review language expectations, diagnose mismatches and export confirmed regression cases",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T06:56:24.638022Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T06:57:35.234734Z"
 }
