@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "fd63eaf359912faa1208f96f3f4d7e9ed03c953f",
-  "message": "test: exercise combined notification and network outage recovery",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T21:11:21.858564Z"
+  "sha": "f0ef2f40f4a7fa5fb2b01905579ae1a2e16b2238",
+  "message": "feat: add Academy lesson runner and qualification reports to development menu",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T21:22:24.262280Z"
 }
