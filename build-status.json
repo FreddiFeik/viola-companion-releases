@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "7bc0b4233d83f164a2750454510989c01f1823ac",
-  "message": "feat: prepare safe alternate API route selection without replaying writes",
-  "status": "completed",
-  "conclusion": "failure",
-  "updated_at": "2026-11-30T17:40:32.993516Z"
+  "sha": "2cc440a45e3ff9c2e737697f8a7c285d61b91781",
+  "message": "fix: align workbench validation with stable release and reserve next beta version",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T17:47:18.511157Z"
 }
