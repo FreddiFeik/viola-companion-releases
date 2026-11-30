@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "18a0c985924d9976a91e88a61fd162b531cc89c6",
   "message": "build: request private network hotfix beta 0.6.2-beta.1+34",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T18:36:11.436040Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T18:37:47.940385Z"
 }
