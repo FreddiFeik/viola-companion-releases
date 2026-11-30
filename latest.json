@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version_name": "0.6.1",
-  "version_code": 33,
-  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/v0.6.1/viola-companion-0.6.1.apk",
-  "sha256": "9f838556e24e1e59176eebd3467edeec35966434b887c953c44b08e0c78b5708",
-  "changelog": "Стабильный релиз: единое оформление, фирменные иконки, адаптивный интерфейс, анимации, языковая лаборатория и служебные уведомления.",
+  "version_name": "0.6.2",
+  "version_code": 35,
+  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/v0.6.2/viola-companion-0.6.2.apk",
+  "sha256": "8b64d181eca28c875b933f3e8f701b7505c7de99ebc0481fc1b3b619a812a73d",
+  "changelog": "Исправлено подключение к Viola при недоступности основного адреса: автоматический резервный маршрут Railway, сохранение привязки и синхронизации.",
   "published": true
 }
