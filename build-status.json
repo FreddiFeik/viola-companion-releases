@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "d79e166eb2ae04b644d6b712a36baf3015863a4b",
   "message": "feat: switch language laboratory to isolated staging and upload confirmed cases",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T07:12:00.243906Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T07:13:40.200835Z"
 }
