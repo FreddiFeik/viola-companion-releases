@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "0320df10141d5a45de8b28456e9c359efeb5e672",
   "message": "fix: bounded FCM token and readiness recovery with actionable diagnostics",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T20:38:09.201099Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T20:39:05.053133Z"
 }
