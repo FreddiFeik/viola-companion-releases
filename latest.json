@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version_name": "0.6.0",
-  "version_code": 21,
-  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/v0.6.0/viola-companion-0.6.0.apk",
-  "sha256": "59c944182f8e6d7aa27031c7265efaa552fa1a16d08fce645116283c5c552426",
-  "changelog": "Dark Fantasy Companion: единый тёмно-фэнтезийный интерфейс мастерской, каталогов, редакторов и канала Viola; собственные состояния загрузки, ошибок и подтверждений; усиленная проверка резервных копий перед восстановлением; безопасное восстановление после прерванной выгрузки предмета; корректное отображение локальных удалений, которые сервер пока не синхронизирует.",
+  "version_name": "0.6.1",
+  "version_code": 33,
+  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/v0.6.1/viola-companion-0.6.1.apk",
+  "sha256": "9f838556e24e1e59176eebd3467edeec35966434b887c953c44b08e0c78b5708",
+  "changelog": "Стабильный релиз: единое оформление, фирменные иконки, адаптивный интерфейс, анимации, языковая лаборатория и служебные уведомления.",
   "published": true
 }
