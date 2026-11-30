@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "7bc0b4233d83f164a2750454510989c01f1823ac",
   "message": "feat: prepare safe alternate API route selection without replaying writes",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T17:39:12.731024Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T17:40:32.993516Z"
 }
