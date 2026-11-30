@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "188b12328be0b01e3add364521c8e4b47495f5cc",
   "message": "fix: expire CI readiness cache and prepare notification tap routing",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T00:29:35.870302Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T00:30:50.055876Z"
 }
