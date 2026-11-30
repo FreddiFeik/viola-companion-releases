@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "5ea2ef9a68172d66a73714e5fd23d968ae09b9fa",
-  "message": "fix: close adaptive card expression and preserve readable character actions",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T08:40:34.460259Z"
+  "sha": "fffa52262b102636cd31cee77c55593a2646eb7d",
+  "message": "polish: unify registry filters, save controls and responsive merchant details",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T09:13:25.369845Z"
 }
