@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "0a39960ecfdba97e9c87cfa9d1d3929dfedd2660",
-  "message": "polish: adaptive home workshop and character controls with accessible content-sized panels",
-  "status": "completed",
-  "conclusion": "failure",
-  "updated_at": "2026-11-30T08:38:49.326509Z"
+  "sha": "5ea2ef9a68172d66a73714e5fd23d968ae09b9fa",
+  "message": "fix: close adaptive card expression and preserve readable character actions",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T08:38:57.558119Z"
 }
