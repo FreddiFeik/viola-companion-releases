@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "8c2bfb7ae72554a0eb359f156c71e1d7ae9d0de0",
   "message": "fix: brace catalogue empty-state branches for Dart analyzer",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T09:26:42.079435Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T09:28:11.744017Z"
 }
