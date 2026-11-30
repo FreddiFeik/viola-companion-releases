@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "4625aeccaad66cc2b8a27964cbdfa719d2d38a65",
   "message": "fix: route batch language analysis through shared transport",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T17:49:22.006771Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T17:51:05.605293Z"
 }
