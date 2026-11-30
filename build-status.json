@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "fffa52262b102636cd31cee77c55593a2646eb7d",
   "message": "polish: unify registry filters, save controls and responsive merchant details",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T09:13:25.369845Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T09:14:50.366877Z"
 }
