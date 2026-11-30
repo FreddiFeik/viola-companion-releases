@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "dd999ab42622b60da07bdce11e0b644eb8283c1d",
-  "message": "ui: distinguish filtered events from unconfirmed delivery in archive",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T00:45:50.132701Z"
+  "sha": "09555be9472ba7ffdc74261972d62d8f0112b813",
+  "message": "assets: add owner-approved Viola launcher artwork and traced brand marks",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T01:03:28.687068Z"
 }
