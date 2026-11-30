@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "e25bd34db2a744b68c8b99a19a339480d8c357fd",
   "message": "feat: display experimental ordered action list and actor diagnostics in laboratory",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T07:38:21.823998Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T07:39:55.003150Z"
 }
