@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "1cb77f7b2f994328ce44521b78da72abbde0287d",
   "message": "fix: advance workbench version beyond published stable 0.6.2+35",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T20:44:41.872926Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T20:46:07.660619Z"
 }
