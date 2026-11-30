@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "c2205b44d46f2e364d344e3d8b5b565bf8a9d7dd",
   "message": "build: request owner-approved private prerelease beta.11+32",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T14:54:25.664975Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T14:55:41.571817Z"
 }
