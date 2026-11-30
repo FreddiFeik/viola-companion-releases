@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "82405a280df879618578c4ac7dbc29348beb675e",
-  "message": "polish: unify laboratory dialogs, support compact state panels and mark language MVP complete",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T08:33:38.936978Z"
+  "sha": "0a39960ecfdba97e9c87cfa9d1d3929dfedd2660",
+  "message": "polish: adaptive home workshop and character controls with accessible content-sized panels",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T08:37:53.529275Z"
 }
