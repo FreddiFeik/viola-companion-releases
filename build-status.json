@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "d11e5889655f973e06df8983aaed4ef69a23d268",
-  "message": "feat: close language lab review loop with persisted retest status and server archive export",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T08:31:49.692537Z"
+  "sha": "82405a280df879618578c4ac7dbc29348beb675e",
+  "message": "polish: unify laboratory dialogs, support compact state panels and mark language MVP complete",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T08:31:58.908559Z"
 }
