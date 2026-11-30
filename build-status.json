@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "e9e92c717a9cb60d365965ea561a1579cc2d2855",
   "message": "feat: edit confirmed ordered regression sequences and include them in replay and export",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T07:58:24.770073Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-11-30T07:59:29.637341Z"
 }
