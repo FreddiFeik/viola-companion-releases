@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "2f2886275290a0ec92c29633d9b1fb669c5d1f29",
-  "message": "feat: apply Viola emblem and Android launcher/notification branding with offline resource tests",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T01:06:45.419112Z"
+  "sha": "1fc79d0d6cde8a10a96ab0e866db36045ee4f909",
+  "message": "ui: unify Viola dialogs, onboarding, feedback and character chronicle surfaces",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T06:36:30.074095Z"
 }
