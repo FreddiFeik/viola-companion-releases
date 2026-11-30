@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "5221c0550ce5c07cc9cc4707911f98ceb201ad31",
-  "message": "fix: preserve platform default transitions and retry private prerelease beta.11",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T15:44:32.046515Z"
+  "sha": "b901f2de6dec61cf31db65a8a773fcc092b8014d",
+  "message": "release: publish owner-approved verified beta.11 APK to beta channel only",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-11-30T16:04:11.121154Z"
 }
