@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "769c6f9e7ca75437fbb54f72c30a74547354f474",
   "message": "test: verify CI readiness cache expires and fallback becomes eligible",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-11-30T00:30:59.497309Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-11-30T00:32:17.715626Z"
 }
