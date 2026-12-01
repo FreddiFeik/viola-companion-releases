@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "f0ef2f40f4a7fa5fb2b01905579ae1a2e16b2238",
-  "message": "feat: add Academy lesson runner and qualification reports to development menu",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-11-30T21:24:09.644335Z"
+  "sha": "bad662da6fdb64f7c12e67a46fb6e944eeac3385",
+  "message": "feat: prepare persistent Academy batch training control and free rehearsal",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-12-01T00:06:09.363705Z"
 }
