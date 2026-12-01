@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "bad662da6fdb64f7c12e67a46fb6e944eeac3385",
-  "message": "feat: prepare persistent Academy batch training control and free rehearsal",
-  "status": "completed",
-  "conclusion": "failure",
-  "updated_at": "2026-12-01T00:07:55.019765Z"
+  "sha": "c5d4bb395a8e156442fa913e3b946bc1c72fb053",
+  "message": "fix: brace Academy batch error state updates for Flutter analyzer",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-12-01T00:32:43.880341Z"
 }
