@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "bad662da6fdb64f7c12e67a46fb6e944eeac3385",
   "message": "feat: prepare persistent Academy batch training control and free rehearsal",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-12-01T00:06:09.363705Z"
+  "status": "completed",
+  "conclusion": "failure",
+  "updated_at": "2026-12-01T00:07:55.019765Z"
 }
