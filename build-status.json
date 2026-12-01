@@ -4,7 +4,7 @@
   "branch": "workbench",
   "sha": "c5d4bb395a8e156442fa913e3b946bc1c72fb053",
   "message": "fix: brace Academy batch error state updates for Flutter analyzer",
-  "status": "in_progress",
-  "conclusion": null,
-  "updated_at": "2026-12-01T00:32:43.880341Z"
+  "status": "completed",
+  "conclusion": "success",
+  "updated_at": "2026-12-01T00:34:58.247292Z"
 }
