@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version_name": "0.6.4-beta.1",
-  "version_code": 38,
-  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/beta-v0.6.4-beta.1/viola-companion-0.6.4-beta.1.apk",
-  "sha256": "4c32fc22a25ea5466ff3c3fd40921a41fbd83c735b277772ef13deb08496e376",
-  "changelog": "Экспериментальный Игровой клуб: оформление, Бункер, анимация шлюза и входа, раздача и переворот карт, публичные досье. Локальная партия на одном устройстве, без онлайн-игры. Доступ через режим разработчика.",
+  "version_name": "0.6.4-beta.2",
+  "version_code": 39,
+  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/beta-v0.6.4-beta.2/viola-companion-0.6.4-beta.2.apk",
+  "sha256": "6a66c789969dcf705f674ccb0ec999f5b0c7c30ebc41c301ed1dda9082c09975",
+  "changelog": "Бункер V2: исправленная заставка шлюза, интерактивный стол, раздача и просмотр карт на игровой сцене, обновлённые досье, выбор кандидата за столом, сцены ничьей, выбывания и победы. Локальная партия на одном устройстве, без онлайн-игры. Проверка нового оформления на Android.",
   "published": true
 }
