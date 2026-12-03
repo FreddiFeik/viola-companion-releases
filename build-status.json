@@ -2,9 +2,9 @@
   "schema": 1,
   "workflow": "Fast Workbench",
   "branch": "workbench",
-  "sha": "c5d4bb395a8e156442fa913e3b946bc1c72fb053",
-  "message": "fix: brace Academy batch error state updates for Flutter analyzer",
-  "status": "completed",
-  "conclusion": "success",
-  "updated_at": "2026-12-01T00:34:58.247292Z"
+  "sha": "8e0c068b8cb9055b54aaaa5caf0cd07024fc0ddf",
+  "message": "Merge Codex pilot: Academy rehearsal reliability (#3)\n\nOwner approved after coordinator review. Preserve Codex commit and tests; validate independently with Fast Workbench. No release or deployment.",
+  "status": "in_progress",
+  "conclusion": null,
+  "updated_at": "2026-12-03T11:35:44.490981Z"
 }
