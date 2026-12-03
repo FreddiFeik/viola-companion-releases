@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version_name": "0.6.2",
-  "version_code": 35,
-  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/v0.6.2/viola-companion-0.6.2.apk",
-  "sha256": "8b64d181eca28c875b933f3e8f701b7505c7de99ebc0481fc1b3b619a812a73d",
-  "changelog": "Исправлено подключение к Viola при недоступности основного адреса: автоматический резервный маршрут Railway, сохранение привязки и синхронизации.",
+  "version_name": "0.6.3",
+  "version_code": 37,
+  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/v0.6.3/viola-companion-0.6.3.apk",
+  "sha256": "2e3d55f9b30eaada06787098a1d3503fcb8fc8b47c29f9ef5cb6d7d393b13ec0",
+  "changelog": "Улучшено восстановление служебных уведомлений и сетевой диагностики; добавлены состояние системы, резервное чтение статуса сборки через GitHub и экспериментальная Академия для владельца: локальная репетиция учебных сессий, пауза, продолжение и история. Автономное платное обучение не включено. Серверные уроки требуют обновлённого полигона; проверка на реальном Android ещё предстоит.",
   "published": true
 }
