@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "beta",
-  "version_name": "0.6.1-beta.11",
-  "version_code": 32,
-  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/beta-v0.6.1-beta.11/viola-companion-0.6.1-beta.11.apk",
-  "sha256": "735f3315a0ae6c482712016305a57aedff8f01e8fe86c4517c3130f52eeb6464",
-  "changelog": "Предрелизная Beta: единый интерфейс, анимации, языковая лаборатория, уведомления Firebase и адаптация экранов.",
+  "version_name": "0.6.4-beta.1",
+  "version_code": 38,
+  "apk_url": "https://github.com/FreddiFeik/viola-companion-releases/releases/download/beta-v0.6.4-beta.1/viola-companion-0.6.4-beta.1.apk",
+  "sha256": "4c32fc22a25ea5466ff3c3fd40921a41fbd83c735b277772ef13deb08496e376",
+  "changelog": "Экспериментальный Игровой клуб: оформление, Бункер, анимация шлюза и входа, раздача и переворот карт, публичные досье. Локальная партия на одном устройстве, без онлайн-игры. Доступ через режим разработчика.",
   "published": true
 }
